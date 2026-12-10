@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="120" viewBox="0 0 820 120">
+<rect x="6" y="8" width="104" height="104" rx="15" fill="#454545"/>
+<rect x="25" y="26" width="66" height="48" rx="6" fill="none" stroke="#fff" stroke-width="6"/>
+<path d="M40 88H76M58 74V88" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<text x="138" y="64" font-family="Arial" font-size="44" font-weight="700" fill="#2b2b2b">telligenc</text>
+<text x="140" y="92" font-family="Arial" font-size="14" font-weight="700" letter-spacing="7" fill="#6e6e6e">COMPUTERS</text>
+</svg>

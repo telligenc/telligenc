@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e1e1e1"/><stop offset="1" stop-color="#9f9f9f"/></linearGradient></defs>
+<rect width="1000" height="680" fill="url(#bg)"/>
+<circle cx="820" cy="130" r="110" fill="#fff" opacity=".22"/>
+<rect x="315" y="190" width="370" height="235" rx="14" fill="#303030" stroke="#b9b9b9" stroke-width="5"/><rect x="335" y="210" width="330" height="195" rx="6" fill="#777"/><path d="M260 440H740L690 485H310Z" fill="#555"/>
+<rect x="55" y="525" width="890" height="105" rx="18" fill="#242424" opacity=".9"/>
+<text x="80" y="565" font-family="Arial" font-size="31" font-weight="700" fill="#fff">NovaBook 14</text>
+<text x="80" y="600" font-family="Arial" font-size="13" font-weight="700" letter-spacing="3" fill="#c8c8c8">LAPTOP · TELLIGENC COMPUTERS</text>
+</svg>
